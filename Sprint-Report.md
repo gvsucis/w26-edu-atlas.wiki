@@ -68,3 +68,7 @@
 *Brief overview of the status of the group and project overall.*
 
 **Kenan:** I believe I described this within the past answers, but I'll do it again. The status of the group is healthy and what I mean by that is we're all ready for the next sprint since we finished everything needed within the last sprint. The client sponsor really liked our prototype, and we have a clear plan for the next sprint. What is more of an issue is trying to upkeep the Jira, Clockify, and everything else since this group likes to primarily communicate through SMS messages for what is needed, but I'll make sure regardless to keep the Jira updated as well. Very good so far.
+
+---
+### Sprint 2 presentation link:
+https://docs.google.com/presentation/d/1hT8mJEnkLC1j5dCCyepVOvHdfYjbrdGrUBYAg2jTtyw/edit?usp=sharing
