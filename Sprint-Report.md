@@ -72,3 +72,86 @@
 ---
 ### Sprint 2 presentation link:
 https://docs.google.com/presentation/d/1hT8mJEnkLC1j5dCCyepVOvHdfYjbrdGrUBYAg2jTtyw/edit?usp=sharing
+
+---
+
+# Sprint 3 Report
+**Prepared by: Kenan Velagic, Zander Barth, Sidarth Sirimalla**
+
+## Sprint Definition
+- Complete backend migration to FastAPI
+- Integrate frontend with backend
+- Train AI Agent
+- Implement AI Agent with backend
+- Explore Meta Glasses capabilities
+- Polish Frontend
+
+---
+
+## Intended Progress
+
+This sprint was centered around getting the AI pipeline operational and connecting the two halves of the application together. The team also finally received the Meta glasses after waiting since Sprint 1, so exploring that integration became an additional goal.
+
+**Kenan Velagic:** My goals this sprint were to finish converting the backend environment to FastAPI, which also carried over from a merge conflict at the end of Sprint 2. Lastly, I'd also like to polish the frontend into its final state and to begin integrating the frontend with the backend so data can flow between them.
+
+**Zander Barth:** 
+
+**Sidarth Sirimalla:** 
+
+---
+
+## Progress Reflection
+
+Sprint 3 marks a meaningful turning point for the project. The backend is now fully on FastAPI, the frontend has been polished and connected to the backend, and the AI agent work is almost finished. All is left is syncing it with the backend.
+
+**Kenan Velagic:** This sprint I feel like I made solid progress for the team. I started on the frontend, keeping user experience at the forefront of what I was doing. I added a profile system so teachers can enter their name and the school they teach at, which gets displayed in the app. I also plan to extend this with email so that AI-generated materials can automatically be saved to a Google Drive folder shared with them. From there, I synced the control panel metrics with whatever settings the user has selected. If a teacher bumps up the reading level, the language and word complexity statistics update to reflect that in real time, making the control panel feel actually useful rather than just decorative. I also removed redundant options, cleaned up the selection inputs, and polished the label text. After, I implemented save configuration and reset configuration so teachers can preserve their preferred settings or wipe them and start fresh. For the dashboard, I simplified Bloom's Taxonomy down to the three lower-order pillars (Remember, Understand, and Apply). On the backend, I completed the migration from Flask to FastAPI, which is a better fit for this project given its structure, conventions, and efficiency. I also made the first endpoint, /health, which the frontend sends a GET request to power an AI System status indicator in the footer. Next sprint I'll be focused on furthering that integration so that lesson plan generation requests flow from the UI all the way through to the AI agent and back.
+
+**Zander Barth:**
+
+**Sidarth Sirimalla:**
+
+---
+
+## Problems Encountered
+
+**Kenan Velagic:** No major blockers this sprint beyond resolving the leftover merge conflict. When I went onto the feature branch and merged with main, it came with a lot of merge conflicts. It was weird because after I merged with main, I thought it would update itself to match the current stable version. I solved it by rebasing and going into the merge conflict and clicking keep what I currently have for each. After that, I updated the backend and integrated it with the backend, but upon committing I hit even more errors. After about 10 minutes of looking for a solution, I realized because my git was tracking a directory that no longer exists. I unstaged those files and pushed the new updated backend. I also didn't spend as much time as I'd like over break since I wanted to relax a little after mid-term exams.
+
+**Zander Barth:**
+
+**Sidarth Sirimalla:** 
+
+---
+
+## Projected Progress
+
+With a stable backend and connected frontend, Sprint 4 will focus on delivering a working lesson plan generation app. Meta glasses exploration will begin running in parallel now that the hardware is in hand.
+
+**Kenan Velagic:** Next sprint I plan to deepen the frontend-backend integration so that lesson plan generation requests are sent, processed by the AI agent, and rendered back in the UI correctly. I will possibly explore the Meta glasses if the sponsor lets us have the chance do to do so.
+
+**Zander Barth:**
+
+**Sidarth Sirimalla:**
+
+---
+
+## Update of Burn Down Chart
+
+<img width="1181" height="603" alt="Screenshot 2026-03-16 at 1 36 17 PM" src="https://github.com/user-attachments/assets/5bff4658-41dd-42a9-a344-8ebb8ad5127b" />
+
+**Kenan Velagic:** While the burndown chart doesn't look ideal, the team got through most of what was needed before Sprint 3 wrapped up. The two things we didn't land were integrating the AI agent into the backend and wiring that into the frontend for lesson plan generation, as those will carry into Sprint 4. On my end, since I was the sole developer on the frontend this sprint, I kept my changes local until I was satisfied with them and ended up committing late in the sprint. I had planned to review and push everything Friday and Saturday but had some family things come up that pushed it (as well as checking Jira tasks "Done"). That's on me and something I'll be more mindful of going into the next sprint.
+
+---
+
+## Teamwork Reflections
+
+**Kenan Velagic:** The team did well this sprint. Communication as always was on point. Everyone knew what they were responsible for and did their part. We've got a good dynamic where if someone has a question or runs into any problems, it gets brought up and worked through. It was also break so I understand we weren't in contact with the sponsor until school came back up, but we had plenty of work for this sprint. This sprint was also a little different compared to the ones before as we separated the work and gave a responsible engineer to finish. I believe this worked better to reduce merge conflicts, and improve efficiency of development.
+
+**Zander Barth:**
+
+**Sidarth Sirimalla:**
+
+---
+
+## Conclusion
+
+Sprint 3 was a solid step forward. The backend is fully on FastAPI, the frontend is connected and polished, and the AI agent work is in progress. The project is entering its most critical phase: end-to-end integration. Once the AI agent is wired into the backend and the frontend can send requests and render responses, EduAtlas will essentially be functional as a product. That's the finish line we're pushing toward in Sprint 4. The team is in a good spot heading into it.
