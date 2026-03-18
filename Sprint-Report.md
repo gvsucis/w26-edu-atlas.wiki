@@ -96,7 +96,7 @@ This sprint was centered around getting the AI pipeline operational and connecti
 
 **Zander Barth:** This sprint I aimed to create a validation pipeline for the AI response so that we can be confident in our results. I also wanted to structure the material generation so that it followed a format. I also hoped to connect the AI to the frontend once the backend and frontend were mature enough.
 
-**Sidarth Sirimalla:** 
+**Sidarth Sirimalla:** For this sprint, I focused on the glasses and its functions, and the next steps to integrate it into our system, along with the web application and the AI model.
 
 ---
 
@@ -108,7 +108,7 @@ Sprint 3 marks a meaningful turning point for the project. The backend is now fu
 
 **Zander Barth:** This sprint I didn't get as much done as I'd hoped due to me going home to see my family for spring break. However, I did set up a validation pipeline for the AI response that I will likely fine tune more next sprint. I also began the framework for the structured output, but that will have to be completed in the next sprint. 
 
-**Sidarth Sirimalla:**
+**Sidarth Sirimalla:** As we finally got a confirmation of the glasses that we will be using for the project, I began to look into its functionalities. I switched to look into the Meta Glasses Gen 2 with Neural band, from the beginning where I was looking into the Gen 1. I did not get much further as I had some health issues to deal with and then I left for spring break, I was able to work a bit during those weeks but not a lot. 
 
 ---
 
@@ -118,7 +118,7 @@ Sprint 3 marks a meaningful turning point for the project. The backend is now fu
 
 **Zander Barth:** I didn't encounter too many problems out of the ordinary, I just found myself short on time with spring break as I was busy doing stuff with family most of the time. There was a lot of trial and error and tinkering while setting up the validation, but that is expected when programming.
 
-**Sidarth Sirimalla:** 
+**Sidarth Sirimalla:** The difficulties that I encountered is that since the glasses for our project are new, they are not too developer friendly and also there is not much information on the glasses. 
 
 ---
 
@@ -130,7 +130,7 @@ With a stable backend and connected frontend, Sprint 4 will focus on delivering 
 
 **Zander Barth:** Next sprint I will finalize the structured output, and hopefully connect the AI to the frontend. It would also be very good if I can set up Google authentication so that generated materials can be saved to drive, and authentication can be done without the need to pass a key around.
 
-**Sidarth Sirimalla:**
+**Sidarth Sirimalla:** For the next sprint I plan to get a plan on integration of glasses to the web app, find the limitations of this part and then work to find work arounds for the plans that we have.
 
 ---
 
@@ -148,7 +148,7 @@ With a stable backend and connected frontend, Sprint 4 will focus on delivering 
 
 **Zander Barth:** We have made good progress on this sprint and are on track. We have found a good rhythm and will continue to split up work and ask questions when needed.
 
-**Sidarth Sirimalla:**
+**Sidarth Sirimalla:** The team is working great, and we have great communication, each member is very helpful to find solutions for any problem in the sprint steps. 
 
 ---
 
