@@ -94,7 +94,7 @@ This sprint was centered around getting the AI pipeline operational and connecti
 
 **Kenan Velagic:** My goals this sprint were to finish converting the backend environment to FastAPI, which also carried over from a merge conflict at the end of Sprint 2. Lastly, I'd also like to polish the frontend into its final state and to begin integrating the frontend with the backend so data can flow between them.
 
-**Zander Barth:** 
+**Zander Barth:** This sprint I aimed to create a validation pipeline for the AI response so that we can be confident in our results. I also wanted to structure the material generation so that it followed a format. I also hoped to connect the AI to the frontend once the backend and frontend were mature enough.
 
 **Sidarth Sirimalla:** 
 
@@ -106,7 +106,7 @@ Sprint 3 marks a meaningful turning point for the project. The backend is now fu
 
 **Kenan Velagic:** This sprint I feel like I made solid progress for the team. I started on the frontend, keeping user experience at the forefront of what I was doing. I added a profile system so teachers can enter their name and the school they teach at, which gets displayed in the app. I also plan to extend this with email so that AI-generated materials can automatically be saved to a Google Drive folder shared with them. From there, I synced the control panel metrics with whatever settings the user has selected. If a teacher bumps up the reading level, the language and word complexity statistics update to reflect that in real time, making the control panel feel actually useful rather than just decorative. I also removed redundant options, cleaned up the selection inputs, and polished the label text. After, I implemented save configuration and reset configuration so teachers can preserve their preferred settings or wipe them and start fresh. For the dashboard, I simplified Bloom's Taxonomy down to the three lower-order pillars (Remember, Understand, and Apply). On the backend, I completed the migration from Flask to FastAPI, which is a better fit for this project given its structure, conventions, and efficiency. I also made the first endpoint, /health, which the frontend sends a GET request to power an AI System status indicator in the footer. Next sprint I'll be focused on furthering that integration so that lesson plan generation requests flow from the UI all the way through to the AI agent and back.
 
-**Zander Barth:**
+**Zander Barth:** This sprint I didn't get as much done as I'd hoped due to me going home to see my family for spring break. However, I did set up a validation pipeline for the AI response that I will likely fine tune more next sprint. I also began the framework for the structured output, but that will have to be completed in the next sprint. 
 
 **Sidarth Sirimalla:**
 
@@ -116,7 +116,7 @@ Sprint 3 marks a meaningful turning point for the project. The backend is now fu
 
 **Kenan Velagic:** No major blockers this sprint beyond resolving the leftover merge conflict. When I went onto the feature branch and merged with main, it came with a lot of merge conflicts. It was weird because after I merged with main, I thought it would update itself to match the current stable version. I solved it by rebasing and going into the merge conflict and clicking keep what I currently have for each. After that, I updated the backend and integrated it with the backend, but upon committing I hit even more errors. After about 10 minutes of looking for a solution, I realized because my git was tracking a directory that no longer exists. I unstaged those files and pushed the new updated backend. I also didn't spend as much time as I'd like over break since I wanted to relax a little after mid-term exams.
 
-**Zander Barth:**
+**Zander Barth:** I didn't encounter too many problems out of the ordinary, I just found myself short on time with spring break as I was busy doing stuff with family most of the time. There was a lot of trial and error and tinkering while setting up the validation, but that is expected when programming.
 
 **Sidarth Sirimalla:** 
 
@@ -128,7 +128,7 @@ With a stable backend and connected frontend, Sprint 4 will focus on delivering 
 
 **Kenan Velagic:** Next sprint I plan to deepen the frontend-backend integration so that lesson plan generation requests are sent, processed by the AI agent, and rendered back in the UI correctly. I will possibly explore the Meta glasses if the sponsor lets us have the chance do to do so.
 
-**Zander Barth:**
+**Zander Barth:** Next sprint I will finalize the structured output, and hopefully connect the AI to the frontend. It would also be very good if I can set up Google authentication so that generated materials can be saved to drive, and authentication can be done without the need to pass a key around.
 
 **Sidarth Sirimalla:**
 
@@ -146,7 +146,7 @@ With a stable backend and connected frontend, Sprint 4 will focus on delivering 
 
 **Kenan Velagic:** The team did well this sprint. Communication as always was on point. Everyone knew what they were responsible for and did their part. We've got a good dynamic where if someone has a question or runs into any problems, it gets brought up and worked through. It was also break so I understand we weren't in contact with the sponsor until school came back up, but we had plenty of work for this sprint. This sprint was also a little different compared to the ones before as we separated the work and gave a responsible engineer to finish. I believe this worked better to reduce merge conflicts, and improve efficiency of development.
 
-**Zander Barth:**
+**Zander Barth:** 
 
 **Sidarth Sirimalla:**
 
