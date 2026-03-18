@@ -146,7 +146,7 @@ With a stable backend and connected frontend, Sprint 4 will focus on delivering 
 
 **Kenan Velagic:** The team did well this sprint. Communication as always was on point. Everyone knew what they were responsible for and did their part. We've got a good dynamic where if someone has a question or runs into any problems, it gets brought up and worked through. It was also break so I understand we weren't in contact with the sponsor until school came back up, but we had plenty of work for this sprint. This sprint was also a little different compared to the ones before as we separated the work and gave a responsible engineer to finish. I believe this worked better to reduce merge conflicts, and improve efficiency of development.
 
-**Zander Barth:** 
+**Zander Barth:** We have made good progress on this sprint and are on track. We have found a good rhythm and will continue to split up work and ask questions when needed.
 
 **Sidarth Sirimalla:**
 
