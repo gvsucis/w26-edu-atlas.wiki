@@ -155,3 +155,7 @@ With a stable backend and connected frontend, Sprint 4 will focus on delivering 
 ## Conclusion
 
 Sprint 3 was a solid step forward. The backend is fully on FastAPI, the frontend is connected and polished, and the AI agent work is in progress. The project is entering its most critical phase: end-to-end integration. Once the AI agent is wired into the backend and the frontend can send requests and render responses, EduAtlas will essentially be functional as a product. That's the finish line we're pushing toward in Sprint 4. The team is in a good spot heading into it.
+
+---
+### Sprint 2 presentation link:
+https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOeSA8/edit?usp=sharing
