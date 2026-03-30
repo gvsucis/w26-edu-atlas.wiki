@@ -8,3 +8,6 @@
 [Meeting 4 Notes.docx](https://github.com/user-attachments/files/25307371/Meeting.4.Notes.docx)
 
 [Meeting 5 Notes.docx](https://github.com/user-attachments/files/25698001/Meeting.5.Notes.docx)
+
+[EduAtlas Meeting 6 Notes.docx](https://github.com/user-attachments/files/26355269/EduAtlas.Meeting.6.Notes.docx)
+
