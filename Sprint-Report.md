@@ -205,8 +205,6 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 ### Projected Progress
 *Give a broad overview, then each team member should reflect on any changes to the backlog (if any) for the next sprint. Once the team velocity is established (consult your velocity chart) this information should be used in planning sprint backlogs. Any major deviations from average velocity should be justified in the report.*
 
-[Sprint 5 Burndown Chart](https://github.com/user-attachments/assets/f8e4472e-c45b-45f0-9d78-bc4811eea861)
-
 **Kenan Velagic:** Overall, the group stayed on task and completed their work on time. The only area we did not fully test was the bilingual AI capability. Though, given the capabilities of the underlying model, it is expected that it supports multiple languages.
 
 **Zander Barth:** Our progress was good, despite the large number of items that were left unfinished. We completed all of our high-weight topics.
@@ -215,6 +213,8 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 ### Update of burn down chart
 *Update your burn down chart according to the progress made and new effort estimates that you can make after the most recent experiences.*
+
+[Sprint 5 Burndown Chart](https://github.com/user-attachments/assets/f8e4472e-c45b-45f0-9d78-bc4811eea861)
 
 ### Teamwork Reflections
 *Team reflections specifically detailing what is working well for the team, and areas in which the team needs to improve.*
