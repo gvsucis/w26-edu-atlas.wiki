@@ -182,7 +182,7 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Zander Barth:** 
 
-**Sidarth Sirimalla:**
+**Sidarth Sirimalla:** This Sprint my target was to refine the Frontend and Backend of the code from my side, Along with that I worked on creating a Google Drive where all the created files will be saved for the teachers to access and make changes and download the created files like the homework, tests or quizzes. 
 
 ### Progress Reflection
 *Give a broad overview, then each team member should Reflect on the progress of the team to date. Where are things going particularly well? What lessons have been learned so far? What has been accomplished? It is particularly nice if you can include links to the major commits in github (e.g., "I wrote a cool feature (c06c6eb) that does the following…")*
@@ -191,7 +191,7 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Zander Barth:**
 
-**Sidarth Sirimalla:** 
+**Sidarth Sirimalla:** The project is currently in a working state with all of our planned task that have been implemented and can be used for testing. The UI can be further improved based on user recommendation to further edit any places that the teachers want changes or improvements. 
 
 ### Problems Encountered
 *Give a broad overview, then each team member should Comment on any significant problems with technical progress or group management. Have there been any substantial changes made to effort estimation and why?*
@@ -200,7 +200,7 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Zander Barth:** 
 
-**Sidarth Sirimalla:** 
+**Sidarth Sirimalla:** On my end I was having some troubles with my laptop. At one point the changes I had made for the Google Drive were not effective, but in the end I was able to get them working in a clean format.
 
 ### Projected Progress
 *Give a broad overview, then each team member should reflect on any changes to the backlog (if any) for the next sprint. Once the team velocity is established (consult your velocity chart) this information should be used in planning sprint backlogs. Any major deviations from average velocity should be justified in the report.*
@@ -211,7 +211,7 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Zander Barth:** 
 
-**Sidarth Sirimalla:** 
+**Sidarth Sirimalla:** The group has been great to work with, both Kenan and Zander were very helpful in any quesitions I had during the project and we communicated through out to ensure we stayed on track
 
 ### Update of burn down chart
 *Update your burn down chart according to the progress made and new effort estimates that you can make after the most recent experiences.*
@@ -223,7 +223,7 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Zander Barth:** 
 
-**Sidarth Sirimalla:** 
+**Sidarth Sirimalla:** The group has been great and the best part was our communication because of which we were able to stay on track, we did encounter some issues with git, but we worked together to resolve it and move forward.
 
 ### Conclusion
 *Brief overview of the status of the group and project overall.*
@@ -232,4 +232,4 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Zander Barth:** 
 
-**Sidarth Sirimalla:** 
+**Sidarth Sirimalla:** This Sprint is the Final stage for us in the project, we have met our goals for what we had inteded to complete on the project, with the frontend, the backend and the AI working smoothly, there is always room to optimize the interface and UI speed up the processing and small betterments 
