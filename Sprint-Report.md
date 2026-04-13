@@ -180,7 +180,7 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Kenan Velagic:** This sprint I was supposed to complete the history log, formatting of generated materials, and evaluate the AI responses. I started the history log early, but I waited for my teammates to implement Google Service, so I didn’t work on it for long. Before the meeting with our project sponsor, the team had created an evaluator using the same model to review its responses and give them a score. However, the sponsor didn’t like that and instead wanted us to review the AI responses ourselves and document the data. I did this 10 times a week for the past two weeks. I didn’t do the formatting of generated materials because, being the last sprint, there were better areas to spend my time on. I can also format it after this sprint.
 
-**Zander Barth:**
+**Zander Barth:** 
 
 **Sidarth Sirimalla:**
 
