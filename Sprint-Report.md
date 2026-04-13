@@ -159,3 +159,77 @@ Sprint 3 was a solid step forward. The backend is fully on FastAPI, the frontend
 ---
 # Sprint 4 presentation link:
 https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOeSA8/edit?usp=sharing
+
+---
+
+# Sprint 5
+
+## Sprint Definition
+- Speed up AI Generation
+- Fine tune Evaluator for AI Response
+- Implement Google Service Drive & History Log
+- Bilingual Support for AI Generation
+
+---
+
+## Sprint 5 Report
+**Prepared by: Kenan, Zander, Sidarth**
+
+### Intended Progress
+*Give a broad overview, then each team member should Describe the features/components you planned to complete by the end of this sprint (the sprint backlog summarized at a high level).*
+
+**Kenan Velagic:** This sprint I was supposed to complete the history log, formatting of generated materials, and evaluate the AI responses. I started the history log early, but I waited for my teammates to implement Google Service, so I didn’t work on it for long. Before the meeting with our project sponsor, the team had created an evaluator using the same model to review its responses and give them a score. However, the sponsor didn’t like that and instead wanted us to review the AI responses ourselves and document the data. I did this 10 times a week for the past two weeks. I didn’t do the formatting of generated materials because, being the last sprint, there were better areas to spend my time on. I can also format it after this sprint.
+
+**Zander Barth:**
+
+**Sidarth Sirimalla:**
+
+### Progress Reflection
+*Give a broad overview, then each team member should Reflect on the progress of the team to date. Where are things going particularly well? What lessons have been learned so far? What has been accomplished? It is particularly nice if you can include links to the major commits in github (e.g., "I wrote a cool feature (c06c6eb) that does the following…")*
+
+**Kenan Velagic:** The project is in a completed state at this point, although there are still a few areas that could be further improved. One of the main things I would focus on going forward is expanding our evaluation dataset. We currently have around 20 evaluations, that sample size is still fairly limited, and additional testing would provide more insights into the AI’s consistency. I'd also like to polish up how the UI is presented. These improvements would help make the application feel more complete. Lastly I would want the AI Agent to generate faster than it currently is. This is something we should work on even when the sprint has ended.
+
+**Zander Barth:**
+
+**Sidarth Sirimalla:** 
+
+### Problems Encountered
+*Give a broad overview, then each team member should Comment on any significant problems with technical progress or group management. Have there been any substantial changes made to effort estimation and why?*
+
+**Kenan Velagic:** There were no accidents this sprint.
+
+**Zander Barth:** 
+
+**Sidarth Sirimalla:** 
+
+### Projected Progress
+*Give a broad overview, then each team member should reflect on any changes to the backlog (if any) for the next sprint. Once the team velocity is established (consult your velocity chart) this information should be used in planning sprint backlogs. Any major deviations from average velocity should be justified in the report.*
+
+[Sprint 5 Burndown Chart](https://github.com/user-attachments/assets/f8e4472e-c45b-45f0-9d78-bc4811eea861)
+
+**Kenan Velagic:** Overall, the group stayed on task and completed their work on time. The only area we did not fully test was the bilingual AI capability. Though, given the capabilities of the underlying model, it is expected that it supports multiple languages.
+
+**Zander Barth:** 
+
+**Sidarth Sirimalla:** 
+
+### Update of burn down chart
+*Update your burn down chart according to the progress made and new effort estimates that you can make after the most recent experiences.*
+
+### Teamwork Reflections
+*Team reflections specifically detailing what is working well for the team, and areas in which the team needs to improve.*
+
+**Kenan:** The team doesn't need any improvement from my perspective. The strongest aspect of the group has been our communication. Also, because we are doing a pull request based workflow instead of directly pushing changes, it has helped us avoid git branches breaking. Sadly, we did this for the last sprint instead of earlier.
+
+**Zander Barth:** 
+
+**Sidarth Sirimalla:** 
+
+### Conclusion
+*Brief overview of the status of the group and project overall.*
+
+**Kenan:** Sprint 5 marks the final stage of our project, and overall the team has successfully delivered on the core objectives we set out to complete. Most of the system is fully functional, with the AI pipeline, frontend, and backend all working together as intended. While there are still minor areas that could be improved such as optimizing AI speed, and polishing the UI, it is in a strong and stable state.
+
+**Zander Barth:** 
+
+**Sidarth Sirimalla:** 
