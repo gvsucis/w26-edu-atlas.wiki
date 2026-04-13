@@ -53,3 +53,6 @@
 
 ## EduAtlas Poster
 [EduAtlas Poster.pptx.pdf](https://github.com/user-attachments/files/26689099/EduAtlas.Poster.pptx.pdf)
+
+## Demo Video
+[EduAtlas Demo](https://github.com/user-attachments/assets/d298e312-8dfa-4855-bbb6-6b3c0d4b2e7f)
