@@ -52,4 +52,4 @@
 [Edu Atlas Feasibility Presentation.pptx](https://github.com/user-attachments/files/25139629/Edu.Atlas.Feasibility.Presentation.pptx)
 
 ## EduAtlas Poster
-[EduAtlas Poster.pptx.pdf](https://github.com/user-attachments/files/26674825/EduAtlas.Poster.pptx.pdf)
+[EduAtlas Poster.pptx.pdf](https://github.com/user-attachments/files/26689099/EduAtlas.Poster.pptx.pdf)
