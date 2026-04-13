@@ -207,6 +207,12 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Kenan Velagic:** Overall, the group stayed on task and completed their work on time. The only area we did not fully test was the bilingual AI capability. Though, given the capabilities of the underlying model, it is expected that it supports multiple languages.
 
+For this next upcoming sprint, I plan to:
+- Evaluate more AI responses
+- Add a favorites section to the History Log
+- Add Email input for "logging in" if they choose not to use GoogleAuth
+- Polish the UI
+
 **Zander Barth:** Our progress was good, despite the large number of items that were left unfinished. We completed all of our high-weight topics.
 
 **Sidarth Sirimalla:** The group has been great to work with, both Kenan and Zander were very helpful in any quesitions I had during the project and we communicated through out to ensure we stayed on track
