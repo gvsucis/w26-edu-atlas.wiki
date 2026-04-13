@@ -180,7 +180,7 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Kenan Velagic:** This sprint I was supposed to complete the history log, formatting of generated materials, and evaluate the AI responses. I started the history log early, but I waited for my teammates to implement Google Service, so I didn’t work on it for long. Before the meeting with our project sponsor, the team had created an evaluator using the same model to review its responses and give them a score. However, the sponsor didn’t like that and instead wanted us to review the AI responses ourselves and document the data. I did this 10 times a week for the past two weeks. I didn’t do the formatting of generated materials because, being the last sprint, there were better areas to spend my time on. I can also format it after this sprint.
 
-**Zander Barth:** 
+**Zander Barth:** My plan for this sprint was to focus on implementing the Google OAuth login on the frontend, and add the ability to upload generated materials to the user's Google Docs
 
 **Sidarth Sirimalla:** This Sprint my target was to refine the Frontend and Backend of the code from my side, Along with that I worked on creating a Google Drive where all the created files will be saved for the teachers to access and make changes and download the created files like the homework, tests or quizzes. 
 
@@ -189,7 +189,7 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Kenan Velagic:** The project is in a completed state at this point, although there are still a few areas that could be further improved. One of the main things I would focus on going forward is expanding our evaluation dataset. We currently have around 20 evaluations, that sample size is still fairly limited, and additional testing would provide more insights into the AI’s consistency. I'd also like to polish up how the UI is presented. These improvements would help make the application feel more complete. Lastly I would want the AI Agent to generate faster than it currently is. This is something we should work on even when the sprint has ended.
 
-**Zander Barth:**
+**Zander Barth:** I was able to accomplish my must-haves for this sprint. With all of the main functionality now implemented, it is time to just polish things up and do a bit more output evaluation. Other than that, we should get all of our documentation in order for the final paper.
 
 **Sidarth Sirimalla:** The project is currently in a working state with all of our planned task that have been implemented and can be used for testing. The UI can be further improved based on user recommendation to further edit any places that the teachers want changes or improvements. 
 
@@ -198,7 +198,7 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Kenan Velagic:** There were no accidents this sprint.
 
-**Zander Barth:** 
+**Zander Barth:** Google login was smooth, but when the upload was introduced, it came with some issues. I eventually just came to the conclusion that I would have to include a couple of keys that would have been nice to not need to use, but for the sake of having that main part of functionality, I settled.
 
 **Sidarth Sirimalla:** On my end I was having some troubles with my laptop. At one point the changes I had made for the Google Drive were not effective, but in the end I was able to get them working in a clean format.
 
@@ -209,7 +209,7 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Kenan Velagic:** Overall, the group stayed on task and completed their work on time. The only area we did not fully test was the bilingual AI capability. Though, given the capabilities of the underlying model, it is expected that it supports multiple languages.
 
-**Zander Barth:** 
+**Zander Barth:** Our progress was good, despite the large number of items that were left unfinished. We completed all of our high-weight topics.
 
 **Sidarth Sirimalla:** The group has been great to work with, both Kenan and Zander were very helpful in any quesitions I had during the project and we communicated through out to ensure we stayed on track
 
@@ -230,6 +230,6 @@ https://docs.google.com/presentation/d/1rBRtzN7FFyZwubNl1Ynkzjbb9s2GiK5Y-UkD9LOe
 
 **Kenan:** Sprint 5 marks the final stage of our project, and overall the team has successfully delivered on the core objectives we set out to complete. Most of the system is fully functional, with the AI pipeline, frontend, and backend all working together as intended. While there are still minor areas that could be improved such as optimizing AI speed, and polishing the UI, it is in a strong and stable state.
 
-**Zander Barth:** 
+**Zander Barth:** Like I said before, the project is in a good, functional spot. We have implemented everything we have been aiming for.
 
 **Sidarth Sirimalla:** This Sprint is the Final stage for us in the project, we have met our goals for what we had inteded to complete on the project, with the frontend, the backend and the AI working smoothly, there is always room to optimize the interface and UI speed up the processing and small betterments 
