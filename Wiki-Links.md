@@ -56,3 +56,7 @@
 
 ## Demo Video
 [EduAtlas Demo](https://github.com/user-attachments/assets/d298e312-8dfa-4855-bbb6-6b3c0d4b2e7f)
+
+## Final Demo
+[Final Demo Download](https://github.com/user-attachments/assets/f3f036a9-52fb-4864-862d-7b67ec88df00)
+
